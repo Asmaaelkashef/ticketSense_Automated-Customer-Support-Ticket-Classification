@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+ticketsense_model_v3/
+ticketsense_model/
+*.zip
+*.pkl
+.env
